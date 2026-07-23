@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background:
+        radial-gradient(circle at top, rgba(212, 175, 55, 0.22), transparent 28%),
+        linear-gradient(135deg, #070707, #151515 65%, #0a0a0a);
+    font-family: Arial, sans-serif;
+    color: #f8f2de;
+}
+
+.luxury-shell {
+    width: 100%;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.luxury-card {
+    width: 100%;
+    max-width: 920px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: linear-gradient(135deg, rgba(25, 25, 25, 0.95), rgba(12, 12, 12, 0.98));
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.6);
+    border-radius: 26px;
+    overflow: hidden;
+}
+
+.luxury-brand {
+    padding: 52px;
+    background:
+        linear-gradient(180deg, rgba(212, 175, 55, 0.2), transparent),
+        linear-gradient(135deg, #1b1b1b, #0e0e0e);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-right: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.luxury-tag {
+    display: inline-block;
+    width: fit-content;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(212, 175, 55, 0.14);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    color: #f2d27b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.luxury-brand h1 {
+    margin: 0 0 12px;
+    font-size: 2.6rem;
+    color: #f4d992;
+}
+
+.luxury-brand p {
+    margin: 0;
+    color: #e6dcc2;
+    line-height: 1.8;
+}
+
+.luxury-form-area {
+    padding: 52px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.luxury-form-area h2 {
+    margin: 0 0 24px;
+    color: #f4d992;
+    font-size: 1.9rem;
+}
+
+.luxury-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-weight: bold;
+    color: #f4d992;
+}
+
+.input-group input {
+    padding: 14px 15px;
+    border-radius: 12px;
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    background: rgba(255, 255, 255, 0.03);
+    color: #fff9e8;
+    outline: none;
+    transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.input-group input::placeholder {
+    color: #bba981;
+}
+
+.input-group input:focus {
+    border-color: #f4d992;
+    box-shadow: 0 0 0 3px rgba(244, 217, 146, 0.16);
+}
+
+button {
+    margin-top: 8px;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #d4af37, #f3d47c);
+    color: #171717;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 10px 24px rgba(212, 175, 55, 0.25);
+}
+
+button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 30px rgba(212, 175, 55, 0.38);
+}
+
+@media (max-width: 760px) {
+    .luxury-card {
+        grid-template-columns: 1fr;
+    }
+
+    .luxury-brand,
+    .luxury-form-area {
+        padding: 32px;
+    }
+}
